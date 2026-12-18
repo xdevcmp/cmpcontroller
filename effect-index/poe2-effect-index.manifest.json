@@ -2,20 +2,20 @@
   "format": "poe2-overlay-effect-index",
   "format_version": 2,
   "game": "poe2",
-  "game_patch": "1.0.0",
-  "scanned_at": "2026-12-11 22:32",
-  "packed_at": "2026-12-11 22:32",
-  "scan_folder": "20261211-223007",
+  "game_patch": "1.0.0c",
+  "scanned_at": "2026-12-18 19:53",
+  "packed_at": "2026-12-18 19:54",
+  "scan_folder": "20261218-195205",
   "counts": {
-    "paths": 322499,
-    "names_only": 73097,
-    "extracted": 249402,
-    "links": 2215152,
+    "paths": 322694,
+    "names_only": 73100,
+    "extracted": 249594,
+    "links": 2217189,
     "keys": 1538,
-    "sounds": 14158
+    "sounds": 14162
   },
   "file": "poe2-effect-index.json.gz",
-  "bytes": 9430859,
-  "raw_bytes": 79461376,
-  "sha256": "a47af09feb34c31bff3a2542194e5e4f8abd89851cc608318db3b26cda2c0679"
+  "bytes": 9485812,
+  "raw_bytes": 79529056,
+  "sha256": "ba1bcd972957d1acd1495a262ac58c500685f3cc18b457a5198f072f1f98c90b"
 }
