@@ -3,19 +3,19 @@
   "format_version": 2,
   "game": "poe2",
   "game_patch": "1.0.0c",
-  "scanned_at": "2026-12-18 19:53",
-  "packed_at": "2026-12-18 19:54",
-  "scan_folder": "20261218-195205",
+  "scanned_at": "2026-12-19 16:20",
+  "packed_at": "2026-12-19 16:26",
+  "scan_folder": "20261219-161843",
   "counts": {
-    "paths": 322694,
-    "names_only": 73100,
-    "extracted": 249594,
-    "links": 2217189,
-    "keys": 1538,
-    "sounds": 14162
+    "paths": 324013,
+    "names_only": 73198,
+    "extracted": 250815,
+    "links": 2222130,
+    "keys": 1580,
+    "sounds": 14220
   },
   "file": "poe2-effect-index.json.gz",
-  "bytes": 9485812,
-  "raw_bytes": 79529056,
-  "sha256": "ba1bcd972957d1acd1495a262ac58c500685f3cc18b457a5198f072f1f98c90b"
+  "bytes": 9516722,
+  "raw_bytes": 79743603,
+  "sha256": "74d540e3fd8b56364234b7708ee85a33b6671ca52840a7b5853782032f87100b"
 }
