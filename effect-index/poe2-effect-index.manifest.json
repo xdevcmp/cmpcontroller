@@ -3,9 +3,9 @@
   "format_version": 2,
   "game": "poe2",
   "game_patch": "1.0.0c",
-  "scanned_at": "2026-12-19 17:26",
-  "packed_at": "2026-12-19 17:26",
-  "scan_folder": "20261219-172412",
+  "scanned_at": "2026-12-19 18:34",
+  "packed_at": "2026-12-19 18:34",
+  "scan_folder": "20261219-183255",
   "counts": {
     "paths": 325529,
     "names_only": 73680,
@@ -14,10 +14,12 @@
     "keys": 1583,
     "sounds": 14222,
     "timelines_with_sounds": 623,
-    "sound_names": 1366
+    "sound_names": 1366,
+    "ao_with_sound_names": 14222,
+    "ao_sound_names": 18331
   },
   "file": "poe2-effect-index.json.gz",
-  "bytes": 9534749,
-  "raw_bytes": 80111427,
-  "sha256": "d19f2948a61902a68c6252076d67f099ca303118ff02d04f7319ed46860108b8"
+  "bytes": 9783562,
+  "raw_bytes": 82098872,
+  "sha256": "4c978d7c62bf14f163f34c0d3a253af82133c98e1bf0dcedd6d3bcf82aca9a94"
 }
